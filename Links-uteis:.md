@@ -23,3 +23,8 @@
 ***
 ### Calculadora de caracteres
 > https://www.contarcaracteres.com/
+
+***
+### Utilizado para verificar os tipos de arredondamentos
+> > exemplo: HALF_EVEN
+> https://www.calculatorsoup.com/calculators/math/roundingnumbers.php
